@@ -1,1 +1,1 @@
-from VafabApi.Unofficial import VafabUnafficial
+from VafabApi.Unofficial import VafabUnafficial, VafabError
